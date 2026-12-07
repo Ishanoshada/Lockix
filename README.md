@@ -177,7 +177,7 @@ Ishan Oshada
 5. Create a new Pull Request
 
 
-**Repository Views** ![Views](https://profile-counter.glitch.me/lockix/count.svg)
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/lockix)
 
 <p align="center">
   <a href="https://www.paypal.com/donate/?business=ic31908%40gmail.com&currency_code=USD">
